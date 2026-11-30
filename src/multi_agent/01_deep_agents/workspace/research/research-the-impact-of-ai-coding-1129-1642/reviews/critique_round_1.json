@@ -1,0 +1,16 @@
+{
+  "approved": false,
+  "quality_score": 1,
+  "missing_topics": [
+    "research_review_text",
+    "ResearchCritique_schema_definition"
+  ],
+  "unsupported_claims": [],
+  "missing_citations": [],
+  "contradictory_evidence": [],
+  "additional_research_tasks": [
+    "Provide the research review text to convert.",
+    "Provide the ResearchCritique schema fields/format to populate."
+  ],
+  "feedback": "I can convert it, but the research review and the ResearchCritique schema definition were not included. Please paste the review and specify the schema fields (or confirm the expected JSON structure)."
+}

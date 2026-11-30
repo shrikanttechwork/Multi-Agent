@@ -1,0 +1,44 @@
+[
+  {
+    "title": "Building effective AI agents",
+    "url": "https://www.anthropic.com/engineering/building-effective-agents",
+    "publisher": "Anthropic Engineering",
+    "scope": "global"
+  },
+  {
+    "title": "Scalable AI System Design Patterns: Complete Guide for Modern AI Systems",
+    "url": "https://www.systemdesignhandbook.com/guides/scalable-ai-system-design-patterns",
+    "publisher": "System Design Handbook",
+    "scope": "global"
+  },
+  {
+    "title": "AI System Architecture Patterns: A Practical Guide",
+    "url": "https://blog.nashtechglobal.com/ai-system-architecture-patterns",
+    "publisher": "NashTech Blog",
+    "scope": "global"
+  },
+  {
+    "title": "vLLM Deep Dive: PagedAttention, Scheduling and Tuning",
+    "url": "https://blog.shubhamtatvamasi.com/vllm-deep-dive-how-pagedattention-continuous-batching-and-the-v1-engine-serve-llms-in-production",
+    "publisher": "Shubham Tatvamasi (practitioner blog)",
+    "scope": "global"
+  },
+  {
+    "title": "Serving Engine Internals — PagedAttention, Continuous Batching, Chunked Prefill",
+    "url": "https://aiengineeringfromscratch.com/lesson?path=phases%2F17-infrastructure-and-production%2F04-vllm-serving-internals",
+    "publisher": "AI Engineering From Scratch",
+    "scope": "global"
+  },
+  {
+    "title": "Anthropic's Workflow Patterns: Simple Over Complex",
+    "url": "https://aiengineeringfromscratch.com/lesson?path=phases%2F14-agent-engineering%2F12-anthropic-workflow-patterns",
+    "publisher": "AI Engineering From Scratch",
+    "scope": "global"
+  },
+  {
+    "title": "AI System Design Patterns 2026: Orchestration, RAG & Reliability",
+    "url": "https://valuestreamai.com/blog/ai-system-design-patterns-2026",
+    "publisher": "ValueStreamAI",
+    "scope": "global"
+  }
+]

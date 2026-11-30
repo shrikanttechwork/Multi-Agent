@@ -1,0 +1,33 @@
+[project]
+name = "multi-agent"
+version = "0.1.0"
+description = "Hands-on notebooks for building multi-agent LLM systems with LangGraph and Deep Agents: deep agents, supervisor, and swarm patterns."
+readme = "README.md"
+authors = [
+    { name = "Shrikant Mahajan", email = "shrikantsm@hotmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "deepagents>=0.7.41",
+    "langchain>=1.5.2",
+    "langchain-mcp-adapters>=0.3.2",
+    "langchain-openai>=1.8.5",
+    "langfuse>=5.2.0",
+    "langgraph>=1.2.24",
+    "langgraph-checkpoint-postgres>=3.2.1",
+    "maskflow-langchain>=0.1.1",
+    "maskflow-sdk>=0.9.2",
+    "mcp>=1.28",
+    "mermaid-magic>=0.1.4",
+    "psycopg[binary,pool]>=3.3.9",
+    "pydantic>=2.14.4",
+    "python-dotenv>=1.2.4",
+    "tavily-python>=0.8.5",
+]
+
+[project.scripts]
+multi-agent = "multi_agent:main"
+
+[build-system]
+requires = ["uv_build>=0.13.6,<0.14.0"]
+build-backend = "uv_build"

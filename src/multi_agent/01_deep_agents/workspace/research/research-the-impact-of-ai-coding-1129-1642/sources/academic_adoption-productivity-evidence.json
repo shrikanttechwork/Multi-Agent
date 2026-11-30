@@ -1,0 +1,110 @@
+[
+  {
+    "title": "The Impact of AI on Developer Productivity: Evidence from GitHub Copilot (Peng, Kalliamvakou, Cihon, Demirer)",
+    "url": "https://arxiv.org/abs/2302.06590",
+    "publisher": "arXiv preprint 2302.06590 (Microsoft Research / MIT / Princeton); working paper",
+    "scope": "global"
+  },
+  {
+    "title": "Measuring GitHub Copilot's Impact on Productivity (Ziegler et al.)",
+    "url": "https://cacm.acm.org/research/measuring-github-copilots-impact-on-productivity",
+    "publisher": "Communications of the ACM (peer-reviewed)",
+    "scope": "global"
+  },
+  {
+    "title": "Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity (METR RCT, Becker et al.)",
+    "url": "https://arxiv.org/abs/2507.09089",
+    "publisher": "arXiv preprint 2507.09089 / METR",
+    "scope": "global"
+  },
+  {
+    "title": "How much does AI impact development speed? An enterprise-based randomized controlled trial",
+    "url": "https://arxiv.org/html/2410.12944v3",
+    "publisher": "arXiv preprint 2410.12944 (Microsoft/Accenture enterprise RCT)",
+    "scope": "global"
+  },
+  {
+    "title": "Experience with GitHub Copilot for Developer Productivity at ZoomInfo",
+    "url": "https://arxiv.org/html/2501.13282v1",
+    "publisher": "arXiv preprint 2501.13282",
+    "scope": "global"
+  },
+  {
+    "title": "Developer Productivity With and Without GitHub Copilot: A Longitudinal Mixed-Methods Case Study",
+    "url": "https://arxiv.org/html/2509.20353v2",
+    "publisher": "arXiv preprint 2509.20353",
+    "scope": "global"
+  },
+  {
+    "title": "How to Cross the AI Code Productivity Divide (summarises METR RCT and 2025 Stack Overflow Developer Survey)",
+    "url": "https://cacm.acm.org/news/how-to-cross-the-ai-code-productivity-divide",
+    "publisher": "Communications of the ACM (news/commentary, secondary)",
+    "scope": "global"
+  },
+  {
+    "title": "The Productivity-Reliability Paradox: Specification-Driven Governance for AI-Augmented Software Development (secondary synthesis of METR, DORA 2024, GitClear, Uplevel)",
+    "url": "https://arxiv.org/html/2605.01160v1",
+    "publisher": "arXiv preprint 2605.01160 (secondary synthesis; future-dated, unverified)",
+    "scope": "global"
+  },
+  {
+    "title": "Usage, Effects and Requirements for AI Coding Assistants in the Enterprise: An Empirical Study",
+    "url": "https://arxiv.org/html/2601.20112v1",
+    "publisher": "arXiv preprint 2601.20112 (future-dated, unverified)",
+    "scope": "global"
+  },
+  {
+    "title": "AI Writes Faster Than Humans Can Review: A Longitudinal Study of an Enterprise '2x' Mandate",
+    "url": "https://arxiv.org/html/2607.01904v2",
+    "publisher": "arXiv preprint 2607.01904 (future-dated, unverified)",
+    "scope": "global"
+  },
+  {
+    "title": "The Impact of AI Coding Assistants on Software Engineering: A Longitudinal Study",
+    "url": "https://arxiv.org/html/2605.23135v2",
+    "publisher": "arXiv preprint 2605.23135 (future-dated, unverified)",
+    "scope": "global"
+  },
+  {
+    "title": "Is There a Junior Penalty? Generative AI and Early-Career Software Developers in U.S. Public Data (Bhatta)",
+    "url": "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=7469778&mirid=1",
+    "publisher": "SSRN working paper",
+    "scope": "global"
+  },
+  {
+    "title": "AI-Assisted Development and the Reshaping of Junior Developer Roles: Risks, Opportunities, and Market Implications (Adam)",
+    "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6409098",
+    "publisher": "SSRN working paper (systematic review of 47 empirical studies)",
+    "scope": "global"
+  },
+  {
+    "title": "Who Will Become the Next Senior? How Generative AI Erodes the Development Pathway in Software Engineering",
+    "url": "https://arxiv.org/html/2607.17067v3",
+    "publisher": "arXiv preprint 2607.17067 (qualitative; future-dated, unverified)",
+    "scope": "global"
+  },
+  {
+    "title": "GitHub Copilot adoption and junior technical hiring composition (entry-level hiring contraction analysis)",
+    "url": "https://arxiv.org/html/2611.31083",
+    "publisher": "arXiv preprint 2611.31083 (future-dated, unverified)",
+    "scope": "global"
+  },
+  {
+    "title": "India Development Update / country economic memorandum excerpt: technology services, GCC ecosystem and AI",
+    "url": "http://documents1.worldbank.org/curated/en/099455510022634209/txt/IDU-26df18db-fc2b-4e0b-91ed-be8ced3d9bce.txt",
+    "publisher": "World Bank (institutional report)",
+    "scope": "region-specific"
+  },
+  {
+    "title": "Labor Market Implications of AI Adoption in South Asia",
+    "url": "https://openknowledge.worldbank.org/bitstreams/a6e15c66-daaa-4c9f-80d5-65951eea2cc5/download",
+    "publisher": "World Bank (institutional report)",
+    "scope": "region-specific"
+  },
+  {
+    "title": "The Multi-Lab Enterprise: Governance, FinOps, and Telemetry Challenges of Multi-Model AI Adoption (enterprise coding-tool spend and vendor share)",
+    "url": "https://arxiv.org/html/2609.31622v1",
+    "publisher": "arXiv preprint 2609.31622 (future-dated, unverified)",
+    "scope": "global"
+  }
+]

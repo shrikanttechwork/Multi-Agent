@@ -1,0 +1,38 @@
+[
+  {
+    "title": "The Impact of AI on Developer Productivity: Evidence from GitHub Copilot",
+    "url": "https://arxiv.org/abs/2302.06590",
+    "publisher": "arXiv preprint 2302.06590 (GitHub Inc. / MIT Sloan)",
+    "scope": "global"
+  },
+  {
+    "title": "The Effects of Generative AI on High-Skilled Work: Evidence from Three Field Experiments with Software Developers",
+    "url": "https://economics.mit.edu/sites/default/files/inline-files/draft_copilot_experiments.pdf",
+    "publisher": "MIT Economics working paper (Cui, Demirer, Jaffe, Musolff, Peng, Salz)",
+    "scope": "global"
+  },
+  {
+    "title": "Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity",
+    "url": "https://metr.org/Early_2025_AI_Experienced_OS_Devs_Study-paper.pdf",
+    "publisher": "METR (Model Evaluation & Threat Research) working paper",
+    "scope": "global"
+  },
+  {
+    "title": "Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of Artificial Intelligence",
+    "url": "https://www.rivista.ai/wp-content/uploads/2025/09/1756729755699.pdf",
+    "publisher": "Stanford Digital Economy Lab working paper (Brynjolfsson, Chandar, Chen)",
+    "scope": "global"
+  },
+  {
+    "title": "Artificial intelligence adoption and its impact on jobs (G20 Framework Working Group technical paper)",
+    "url": "https://www.ilo.org/sites/default/files/2025-07/G20_ILO_Artificial%20intelligence%20adoption%20and%20its%20impact%20on%20jobs.pdf",
+    "publisher": "International Labour Organization (ILO), G20 technical paper",
+    "scope": "global"
+  },
+  {
+    "title": "Policy Brief: AI and youth employment in the Philippines (based on ILO Working Paper 140 GenAI exposure index)",
+    "url": "https://www.ilo.org/sites/default/files/2026-02/brief-AI-youth-employment-updated-philippines.pdf",
+    "publisher": "International Labour Organization (ILO)",
+    "scope": "region-specific"
+  }
+]

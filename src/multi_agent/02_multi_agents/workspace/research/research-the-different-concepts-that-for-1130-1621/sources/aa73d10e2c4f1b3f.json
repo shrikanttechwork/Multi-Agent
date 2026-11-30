@@ -1,0 +1,56 @@
+[
+  {
+    "title": "MLSys: The New Frontier of Machine Learning Systems",
+    "url": "https://arxiv.org/abs/1904.03257",
+    "publisher": "arXiv (MLSys position paper; later published in Communications of the ACM)",
+    "scope": "global"
+  },
+  {
+    "title": "MLOps Spanning Whole Machine Learning Life Cycle: A Survey",
+    "url": "https://arxiv.org/pdf/2304.07296",
+    "publisher": "arXiv (survey)",
+    "scope": "global"
+  },
+  {
+    "title": "A Multivocal Review of MLOps Practices, Challenges and Open Issues",
+    "url": "https://arxiv.org/html/2406.09737v2",
+    "publisher": "arXiv / peer-reviewed multivocal literature review",
+    "scope": "global"
+  },
+  {
+    "title": "Machine Learning Operations: A Survey on MLOps",
+    "url": "https://arxiv.org/pdf/2202.10169",
+    "publisher": "arXiv (survey)",
+    "scope": "global"
+  },
+  {
+    "title": "Machine Learning Operations: A Mapping Study",
+    "url": "https://arxiv.org/pdf/2409.19416",
+    "publisher": "arXiv (systematic mapping study)",
+    "scope": "global"
+  },
+  {
+    "title": "Communication-Efficient Large-Scale Distributed Deep Learning: A Comprehensive Survey",
+    "url": "https://arxiv.org/html/2404.06114v1",
+    "publisher": "arXiv (comprehensive survey)",
+    "scope": "global"
+  },
+  {
+    "title": "A Hierarchical Survey of Fault Tolerance for Deep Learning Systems",
+    "url": "https://arxiv.org/abs/2204.01942",
+    "publisher": "arXiv (survey)",
+    "scope": "global"
+  },
+  {
+    "title": "A Comprehensive Survey on Distributed Deep Learning Training: Parallelism Strategies, Frameworks, and Network Interconnects",
+    "url": "https://www.preprints.org/manuscript/202512.2207",
+    "publisher": "Preprints.org (survey preprint)",
+    "scope": "global"
+  },
+  {
+    "title": "Alpa: Automating Inter- and Intra-Operator Parallelism for Distributed Deep Learning",
+    "url": "https://arxiv.org/abs/2201.12023",
+    "publisher": "arXiv (OSDI/USENIX-style systems paper)",
+    "scope": "global"
+  }
+]

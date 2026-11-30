@@ -1,0 +1,50 @@
+[
+  {
+    "title": "The Impact of AI on Developer Productivity: Evidence from GitHub Copilot",
+    "url": "https://arxiv.org/abs/2302.06590",
+    "publisher": "arXiv (Peng, Kalliamvakou, Cihon, Demirer), 2023",
+    "scope": "global"
+  },
+  {
+    "title": "Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity",
+    "url": "https://arxiv.org/abs/2507.09089",
+    "publisher": "arXiv (Becker, Rush, Barnes, Rein) / METR, 2025",
+    "scope": "global"
+  },
+  {
+    "title": "The Effects of Generative AI on High-Skilled Work: Evidence from Three Field Experiments with Software Developers",
+    "url": "https://papers.ssrn.com/abstract=4945566",
+    "publisher": "SSRN working paper (Cui, Demirer, Jaffe, Musolff, Peng, Salz), 2024-2025",
+    "scope": "global"
+  },
+  {
+    "title": "Developer Productivity With and Without GitHub Copilot: A Longitudinal Mixed-Methods Case Study",
+    "url": "https://arxiv.org/html/2509.20353v2",
+    "publisher": "arXiv preprint, 2025 (secondary source; used only for its literature synthesis)",
+    "scope": "global"
+  },
+  {
+    "title": "Labor Market Consequences of Generative AI: Early Evidence from Norway",
+    "url": "https://ideas.repec.org/p/ces/ceswps/_12752.html",
+    "publisher": "CESifo Working Paper No. 12752 (RePEc listing)",
+    "scope": "global"
+  },
+  {
+    "title": "Evolving digital skill demands before and after generative AI: a global network analysis via Upwork data",
+    "url": "https://link.springer.com/article/10.1007/s10618-026-01271-2",
+    "publisher": "Data Mining and Knowledge Discovery (Springer)",
+    "scope": "global"
+  },
+  {
+    "title": "The Privilege of Exposure: Caste and Generative AI in India's Graduate Labour Market",
+    "url": "https://arxiv.org/abs/2606.13314v1",
+    "publisher": "arXiv preprint (identifier unverified)",
+    "scope": "region-specific"
+  },
+  {
+    "title": "The Productivity-Reliability Paradox: Specification-Driven Governance for AI-Augmented Software Development",
+    "url": "https://arxiv.org/pdf/2605.01160",
+    "publisher": "arXiv preprint (identifier unverified; used only as secondary synthesis)",
+    "scope": "global"
+  }
+]
