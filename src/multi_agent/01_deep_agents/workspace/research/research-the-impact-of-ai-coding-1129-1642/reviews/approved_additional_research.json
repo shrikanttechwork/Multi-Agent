@@ -1,8 +1,0 @@
-{
-  "tasks": [
-    "Provide the research review text to convert.",
-    "Provide the ResearchCritique schema fields/format to populate."
-  ],
-  "reason": "The critic's round-1 review (quality_score 1, approved=false) lists two missing topics: 'research_review_text' and 'ResearchCritique_schema_definition'. The feedback asks for the research review text and the ResearchCritique schema fields/format. These are inputs the reviewer must supply, not evidence gaps that web or academic researchers can close by searching. Authorisation is requested to determine whether these two items should be pursued as follow-up research tasks or whether the report should be finalised with the gaps disclosed.",
-  "constraints": ""
-}

@@ -25,3 +25,8 @@ dist/
 .DS_Store
 .idea/
 .vscode/
+
+# Agent research run outputs (generated per run)
+src/multi_agent/**/workspace/research/*
+# ...but keep the provided homework sample used by the critic exercise
+!src/multi_agent/01_deep_agents/homework_for_multi-agent_module/part2/workspace/research/sample-kaveri-draft/
